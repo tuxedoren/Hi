@@ -1,6 +1,5 @@
 # (・・?)
 
-<a href=“https://colormytree.me/2026/01M93V7AN0T1JEGXGX55A5Z21D”>color my tree</a>
 
 <center><h2>ponytown</h2></center>
       <centet><p>they / them</p></center>
